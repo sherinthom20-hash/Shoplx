@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoplyx - A Smarter Way to Shop Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>Shoplyx</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <h1>A Smarter Way to<br><span class="gradient-text">Shop Online</span></h1>
+            <p class="hero-subtitle">Discover amazing products at unbeatable prices with our seamless shopping experience</p>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for products...">
+                <button class="search-btn">Search</button>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Shop Now</button>
+                <button class="btn btn-secondary">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Designed for a <span class="gradient-text">Seamless Shopping Experience</span></h2>
+            <p class="section-subtitle">We've crafted every detail to make your shopping journey smooth and enjoyable</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Checkout</h3>
+                    <p>Complete your purchase in seconds with our streamlined checkout process</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Payments</h3>
+                    <p>Your transactions are protected with enterprise-grade security</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your orders delivered quickly with our express shipping options</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated team is always here to help you with any questions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <p class="section-subtitle">Browse our wide selection of categories</p>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Electronics</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Fashion</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Home & Living</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Sports</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="shop">
+        <div class="container">
+            <h2>Featured Products <span class="badge">Sample</span></h2>
+            <p class="section-subtitle">Explore our handpicked selection of top products</p>
+            <div class="products-grid">
+                <div class="product-card" data-id="1" data-name="Wireless Earbuds" data-price="79.99">
+                    <div class="product-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Earbuds</h3>
+                        <p class="product-desc">High-quality sound experience</p>
+                        <div class="product-footer">
+                            <span class="price">$79.99</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(1, 'Wireless Earbuds', 79.99)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-id="2" data-name="Smart Watch" data-price="199.99">
+                    <div class="product-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Smart Watch</h3>
+                        <p class="product-desc">Track your fitness goals</p>
+                        <div class="product-footer">
+                            <span class="price">$199.99</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(2, 'Smart Watch', 199.99)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-id="3" data-name="Bluetooth Speaker" data-price="59.99">
+                    <div class="product-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bluetooth Speaker</h3>
+                        <p class="product-desc">Portable and powerful</p>
+                        <div class="product-footer">
+                            <span class="price">$59.99</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(3, 'Bluetooth Speaker', 59.99)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-id="4" data-name="Laptop Stand" data-price="49.99">
+                    <div class="product-image">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Laptop Stand</h3>
+                        <p class="product-desc">Ergonomic design</p>
+                        <div class="product-footer">
+                            <span class="price">$49.99</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(4, 'Laptop Stand', 49.99)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-content">
+                <div class="product-detail-image">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="product-detail-info">
+                    <span class="product-badge">Featured</span>
+                    <h2>Premium Wireless Headphones Pro Max</h2>
+                    <p class="product-detail-desc">Experience studio-quality sound with our premium wireless headphones. Features active noise cancellation, 40-hour battery life, and premium comfort padding.</p>
+                    <div class="product-specs">
+                        <div class="spec">
+                            <i class="fas fa-battery-full"></i>
+                            <span>40hr Battery</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-bluetooth"></i>
+                            <span>Bluetooth 5.0</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-volume-up"></i>
+                            <span>Active Noise Cancellation</span>
+                        </div>
+                    </div>
+                    <div class="product-price-section">
+                        <span class="detail-price">$49.00</span>
+                        <button class="btn btn-primary" onclick="addToCart(5, 'Premium Wireless Headphones Pro Max', 49.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart-section">
+        <div class="container">
+            <h2>Your Cart <span class="badge">Demo</span></h2>
+            <div class="cart-content" id="cartContent">
+                <div class="cart-empty">
+                    <i class="fas fa-shopping-cart"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-summary" id="cartSummary" style="display: none;">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>$5.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-full" onclick="proceedToCheckout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="checkout-section" id="checkoutSection">
+        <div class="container">
+            <h2>Checkout <span class="badge">Demo</span></h2>
+            <div class="checkout-progress">
+                <div class="progress-step active">
+                    <div class="step-circle">1</div>
+                    <span>Shipping</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-circle">2</div>
+                    <span>Payment</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-circle">3</div>
+                    <span>Confirm</span>
+                </div>
+            </div>
+            <div class="checkout-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Address</label>
+                    <input type="text" placeholder="123 Main St">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>City</label>
+                        <input type="text" placeholder="New York">
+                    </div>
+                    <div class="form-group">
+                        <label>Zip Code</label>
+                        <input type="text" placeholder="10001">
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-full" onclick="confirmOrder()">Place Order</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="order-confirmed" id="orderConfirmed" style="display: none;">
+        <div class="container">
+            <div class="confirmation-content">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Order Confirmed! <span class="badge">Demo</span></h2>
+                <p>Thank you for your purchase. Your order has been confirmed and will be shipped soon.</p>
+                <button class="btn btn-primary" onclick="resetDemo()">Continue Shopping</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-section" id="about">
+        <div class="container">
+            <h2>Why This <span class="gradient-text">E-commerce Layout</span> Works</h2>
+            <p class="section-subtitle">Our design principles ensure the best shopping experience</p>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Clean Visual Hierarchy</h3>
+                    <p>Strategic use of spacing and typography guides users naturally through the shopping journey</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile-First Design</h3>
+                    <p>Responsive layouts that work beautifully on any device, from phones to desktops</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-mouse-pointer"></i>
+                    </div>
+                    <h3>Intuitive Navigation</h3>
+                    <p>Easy-to-use interface that helps customers find what they're looking for quickly</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Conversion Optimized</h3>
+                    <p>Every element is designed to guide users toward making a purchase decision</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2>Sample Customer Reviews</h2>
+            <p class="section-subtitle">See what our customers are saying about us</p>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Amazing shopping experience! The checkout was so smooth and my order arrived faster than expected."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best prices I've found anywhere. The quality of products exceeded my expectations. Will definitely shop here again!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Michael Chen</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Customer service was incredible. They helped me with my order and went above and beyond to ensure satisfaction."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Emily Davis</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter" id="contact">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated <span class="badge">Demo</span></h2>
+                <p>Subscribe to our newsletter for exclusive deals and updates</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Shoplyx</span>
+                    </div>
+                    <p>Your one-stop destination for all your shopping needs. Quality products, great prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shoplyx. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
